@@ -4,6 +4,13 @@
 
 int main()
 {
+
+    char name[50];
+     printf("Who are you?\n> ");
+     scanf("%s", name);
+     printf("Hello, %s!\n", name);
+
+     
     srand(time(NULL));   // 乱数シードを現在時刻で初期化 
 
     int h = 0;   // 表の回数 
